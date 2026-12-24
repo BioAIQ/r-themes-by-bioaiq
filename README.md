@@ -35,13 +35,20 @@ A [ggplot2](https://ggplot2.tidyverse.org) theme and color palette with the BioA
 
 </details>
 
-## Usage
+## Installation
 
-Download [`bioaiq.R`](bioaiq.R) into your project, then source it after loading ggplot2:
+```r
+install.packages("remotes")
+remotes::install_github("BioAIQ/r-themes-by-bioaiq")
+```
+
+The repository is called `r-themes-by-bioaiq`, but the package is called `bioaiq`.
+
+## Usage
 
 ```r
 library(ggplot2)
-source("bioaiq.R")
+library(bioaiq)
 
 ggplot(iris, aes(Species, Sepal.Length, fill = Species)) +
   geom_boxplot() +

@@ -1,0 +1,17 @@
+Package: bioaiq
+Title: 'ggplot2' Theme and Color Palette by BioAIQ
+Version: 0.1.0
+Authors@R:
+    person("Lincolm", "Ferreira de Aguiar", email = "lincolm@bioaiq.com",
+           role = c("aut", "cre"))
+Description: Provides a 'ggplot2' theme and a color palette with the BioAIQ
+    visual identity.
+License: Apache License (>= 2)
+URL: https://github.com/BioAIQ/r-themes-by-bioaiq
+BugReports: https://github.com/BioAIQ/r-themes-by-bioaiq/issues
+Encoding: UTF-8
+Depends:
+    R (>= 3.5.0)
+Imports:
+    ggplot2 (>= 3.4.0),
+    grDevices

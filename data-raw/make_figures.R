@@ -1,7 +1,7 @@
 # Regenerates the README images. Run from the repository root:
-#   Rscript man/figures/make_figures.R
+#   Rscript data-raw/make_figures.R
 library(ggplot2)
-source("bioaiq.R")
+source("R/bioaiq.R")
 
 out <- "man/figures"
 base <- c(purple = BIOAIQ_PURPLE, green = BIOAIQ_GREEN, orange = BIOAIQ_ORANGE,
